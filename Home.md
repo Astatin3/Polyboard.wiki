@@ -1,6 +1,6 @@
-### Welcome to the Modulator wiki!
+### Welcome to the Polyboard wiki!
 
-Modulator is basically just a fancy dashboard template, but with a very extensible module system, and security features!
+Polyboard is basically just a fancy dashboard template, but with a very extensible module system, and security features!
 
 ## Overview
 
